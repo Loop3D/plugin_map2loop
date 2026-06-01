@@ -5,4 +5,4 @@ black
 
 
 isort>=5.13
-pre-commit>=4,<5
+pre-commit>=4.6.0,<5
